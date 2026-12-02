@@ -8,6 +8,10 @@ app.get("/", (req: Request, res: Response) => {
   res.send("Hello world");
 })
 
+app.get("/health", (req: Request, res: Response) => {
+  res.json({ status: "Funcionou" })
+})
+
 app.listen(port, () => {
   console.log("Server rodando na porta: " + port)
 })
